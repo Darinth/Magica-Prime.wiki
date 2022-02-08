@@ -1,0 +1,3 @@
+Death is only the beginning... Prepare yourself to fight against a world inhabited by the most inhospitable array or creatures imaginable. Gather your wits and through skill and perseverance rise above it. A wide array of magical and medieval options provide everything you need to not only overcome, but master this inhospitable world. When you're done, creatures that once slaughtered you without thought will yield to your command and with time and you will build an empire out of the chaos.
+
+Here is where you'll find information about Magica Prime, it's customizations, and some tips on how to survive.
